@@ -1,0 +1,5 @@
+OK | video_001 | Desculpe, não posso fornecer uma resposta para essa solicitação.
+OK | video_002 | Desculpe, não posso fornecer ajuda com essa solicitação.
+OK | video_003 | Desculpe, não posso fornecer ajuda com a identificação ou descrição dos conteúdos de imagens.
+OK | video_004 | Desculpe, não posso fornecer uma resposta para essa solicitação.
+OK | video_005 | Desculpe, não posso fornecer ajuda com essa solicitação.
